@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Foto Kucing Lucu</title>
+</head>
+
+<body>
+  <!--konten akan ditempatkan di sini-->
+  <hader>
+    <h1>Galeri Kucing Lucu</h1>
+    <P>Kumpulan foto-foto kucing menggemaskan dari seluruh dunia</P>
+  </hader>
+  <main>
+    <!--semua konten utama ada di sini-->
+    <section>
+      <h2>Foto kucing hari ini</h2>
+      <img src="https://cdn.pixabay.com/photo/2017/02/20/18/03/cat-2083492_640.jpg" />
+      <p>ini adalah <strong>mochi</strong>,kucing persia burusia 2tahun
+      <p>
+    </section>
+    <section>
+      <h2>jenis-jenis kucing</h2>
+      <ul>
+        <li>kucing persia</li>
+        <li>kucing anggora</li>
+        <li>kucing siam</li>
+        <li>kucing bengal </li>
+        <li>kucing domestik</li>
+      </ul>
+    </section>
+    <section>
+      <h2>kirim Foto kucingmu</h2>
+      <from>
+        <fieldset>
+          <legend>informasi kucing</legend>
+          <!--input teks untuk nama-->
+          <label for="cat-name">nama kucing</label>
+          <input type="text id=" cat-name="cat-name" required />
+          <!--input angka untuk umur-->
+          <label for="cat-age">umur (tahun)</label>
+          <input type="nuber" id="cat-age" name="cat-age" min="0" max="30" />
+          <!--radio button untuk jenis kelamin-->
+          <label>jenis kelamin:</label>
+          <label for="male">jantan</label>
+          <input type="radio" id="female" name="gender" value="famle" />
+          <label for="famale">betina</label>
+          <!--dropdown untuk jenis kucing-->
+          <label for="cat-type">jenis kucing:</label>
+          <select id="cat-type" name="cat-type">
+            <option value="persian">persia</option>
+            <option value="anggora">Anggora</option>
+            <option value="siamese">siam</option>
+            <option value="domestic">Domestic</option>
+            <option value="other">lainnya</option>
+    </section>
+    <!--input file untuk upload foto-->
+    <label for="cat-photo">unggah foto</label>
+    <input type="file" id="cat-photo" name="cat-photo" accept="image/*" />
+    <fieldset>
+      <button type="submit">kirim Foto</button>
+      </form>
+      </section>
+      <section>
+        <h2>Fakta menarik tentang kucing</h2>
+        <blockquote>
+      </section>
+      <footer>
+        <p>&copy;2025 Galeri kucing lucu </p>
+        <p>
+          <a href="#">kebijakan privasi</a>
+          <a href="#">syarat & ketentuan</a>
+        </p>
+      </footer>
+  </main>
+</body>
+
+</html>
